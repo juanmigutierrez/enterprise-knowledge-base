@@ -118,7 +118,7 @@ services:
 
   # ------------------------------------------------ models (optional)
   ollama:
-    image: ollama/ollama:0.40.16
+    image: ollama/ollama:0.40.21
     volumes: ["ollama-models:/root/.ollama"]
     ports: ["127.0.0.1:11434:11434"]
     profiles: ["models"]
