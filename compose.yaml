@@ -90,7 +90,7 @@ services:
   seaweedfs:
     # The raw store: originals behind the S3 API (S17, D13). No identities are
     # configured, so it takes the placeholder credentials ekb signs with locally.
-    image: chrislusf/seaweedfs:4.55
+    image: chrislusf/seaweedfs:4.56
     command: ["server", "-s3", "-s3.port=8333", "-dir=/data", "-master.volumeSizeLimitMB=64"]
     ports: ["127.0.0.1:8333:8333"]
     healthcheck:
